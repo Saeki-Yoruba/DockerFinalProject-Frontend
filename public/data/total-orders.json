@@ -1,0 +1,54 @@
+[
+    {
+        "id": 101,
+        "orderNo": "A240824-001",
+        "tableId": 1,
+        "tableCode": "T1",
+        "orderType": "DINE_IN",
+        "status": "AWAITING_PAYMENT",
+        "total": 540,
+        "createdAt": "2025-08-24T10:15:00+08:00",
+        "note": "加點可樂"
+    },
+    {
+        "id": 102,
+        "orderNo": "A240824-002",
+        "tableId": 2,
+        "tableCode": "T2",
+        "orderType": "DINE_IN",
+        "status": "PREPARING",
+        "total": 370,
+        "createdAt": "2025-08-24T10:40:00+08:00"
+    },
+    {
+        "id": 103,
+        "orderNo": "A240824-003",
+        "tableId": 3,
+        "tableCode": "T3",
+        "orderType": "DINE_IN",
+        "status": "SERVED",
+        "total": 980,
+        "createdAt": "2025-08-24T10:55:00+08:00"
+    },
+    {
+        "id": 104,
+        "orderNo": "A240824-004",
+        "tableId": 4,
+        "tableCode": "T4",
+        "orderType": "DINE_IN",
+        "status": "COMPLETED",
+        "total": 220,
+        "createdAt": "2025-08-24T10:20:00+08:00"
+    },
+    {
+        "id": 201,
+        "orderNo": "A240824-TAKE-01",
+        "tableId": null,
+        "tableCode": null,
+        "orderType": "TAKEOUT",
+        "status": "PAID",
+        "total": 150,
+        "createdAt": "2025-08-24T10:05:00+08:00",
+        "note": "外帶（不顯示在桌位）"
+    }
+]

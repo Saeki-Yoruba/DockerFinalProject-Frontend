@@ -1,0 +1,90 @@
+/* 引用 Google Fonts（範例：Noto Sans TC） */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+
+/* 內文字型 */
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  font-weight: 400;
+  color: #333;
+  background-color: #fdfdfd;
+  line-height: 1.6;
+}
+
+/* 標題字型 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  color: #0f0f0f;
+}
+
+label.required::after {
+  content: " *";
+  color: red;
+}
+
+.merchant-dark {
+  background: #0f172a;
+  min-height: 100vh;
+  color: #e5e7eb;
+}
+
+.topbar {
+  background: #111827;
+  border-bottom: 1px solid #1f2937;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.swal2-container {
+  z-index: 20000 !important;
+}
+
+.dark-swal {
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6) !important;
+}
+
+.dark-swal .swal2-title {
+  color: #facc15 !important;
+  font-weight: bold;
+}
+
+.dark-swal .swal2-html-container {
+  color: #e2e8f0 !important;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+/* WebKit / Blink */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #38bdf8 #0f172a;
+}

@@ -1,0 +1,145 @@
+{
+    "groupId": "G20250225001",
+    "tableNo": "B07",
+    "status": "ORDERING",
+    "createdAt": "2025-02-25T12:10:00Z",
+    "orders": [
+        {
+            "orderId": 301,
+            "user": {
+                "id": 1,
+                "name": "小明",
+                "isGuest": false
+            },
+            "status": "UNPAID",
+            "createdAt": "2025-02-25T12:15:00Z",
+            "totalAmount": 290,
+            "items": [
+                {
+                    "id": 1,
+                    "productId": 1,
+                    "name": "石鍋蓋飯",
+                    "quantity": 1,
+                    "price": 150,
+                    "note": "不要辣",
+                    "progress": "COOKING"
+                },
+                {
+                    "id": 2,
+                    "productId": 10,
+                    "name": "咖啡",
+                    "quantity": 2,
+                    "price": 70,
+                    "note": "去冰",
+                    "progress": "WAITING"
+                }
+            ]
+        },
+        {
+            "orderId": 302,
+            "user": {
+                "id": "GUEST001",
+                "name": "訪客001",
+                "isGuest": true
+            },
+            "status": "UNPAID",
+            "createdAt": "2025-02-25T12:20:00Z",
+            "totalAmount": 170,
+            "items": [
+                {
+                    "id": 3,
+                    "productId": 4,
+                    "name": "漢堡",
+                    "quantity": 1,
+                    "price": 170,
+                    "note": "",
+                    "progress": "WAITING"
+                }
+            ]
+        },
+        {
+            "orderId": 303,
+            "user": {
+                "id": 2,
+                "name": "小華",
+                "isGuest": false
+            },
+            "status": "UNPAID",
+            "createdAt": "2025-02-25T12:25:00Z",
+            "totalAmount": 520,
+            "items": [
+                {
+                    "id": 4,
+                    "productId": 7,
+                    "name": "綜合烤串(5串)",
+                    "quantity": 2,
+                    "price": 200,
+                    "note": "多蔥",
+                    "progress": "COOKING"
+                },
+                {
+                    "id": 5,
+                    "productId": 9,
+                    "name": "冰淇淋",
+                    "quantity": 1,
+                    "price": 120,
+                    "note": "巧克力",
+                    "progress": "DONE"
+                }
+            ]
+        },
+        {
+            "orderId": 304,
+            "user": {
+                "id": "GUEST002",
+                "name": "訪客002",
+                "isGuest": true
+            },
+            "status": "PENDING",
+            "createdAt": "2025-02-25T12:28:00Z",
+            "totalAmount": 200,
+            "items": [
+                {
+                    "id": 6,
+                    "productId": 8,
+                    "name": "鬆餅",
+                    "quantity": 1,
+                    "price": 130,
+                    "note": "加蜂蜜",
+                    "progress": "WAITING"
+                },
+                {
+                    "id": 7,
+                    "productId": 10,
+                    "name": "咖啡",
+                    "quantity": 1,
+                    "price": 70,
+                    "note": "熱的",
+                    "progress": "WAITING"
+                }
+            ]
+        },
+        {
+            "orderId": 305,
+            "user": {
+                "id": 3,
+                "name": "小美",
+                "isGuest": false
+            },
+            "status": "PAID",
+            "createdAt": "2025-02-25T12:30:00Z",
+            "totalAmount": 230,
+            "items": [
+                {
+                    "id": 8,
+                    "productId": 6,
+                    "name": "壽司",
+                    "quantity": 1,
+                    "price": 230,
+                    "note": "",
+                    "progress": "DONE"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "id": "T1",
+        "x": 60,
+        "y": 60,
+        "status": "available"
+    },
+    {
+        "id": "T2",
+        "x": 220,
+        "y": 60,
+        "status": "reserved",
+        "guestName": "王小姐",
+        "guestPhone": "0912-xxx-xxx",
+        "start": "—",
+        "end": "18:30"
+    },
+    {
+        "id": "T3",
+        "x": 380,
+        "y": 60,
+        "status": "occupied",
+        "guestName": "李先生",
+        "guestPhone": "0987-xxx-xxx",
+        "start": "17:45",
+        "end": "18:45"
+    },
+    {
+        "id": "T4",
+        "x": 540,
+        "y": 60,
+        "status": "available"
+    },
+    {
+        "id": "T5",
+        "x": 60,
+        "y": 180,
+        "status": "cleaning"
+    },
+    {
+        "id": "T6",
+        "x": 220,
+        "y": 180,
+        "status": "available"
+    },
+    {
+        "id": "T7",
+        "x": 380,
+        "y": 180,
+        "status": "available"
+    },
+    {
+        "id": "T8",
+        "x": 540,
+        "y": 180,
+        "status": "available"
+    }
+]

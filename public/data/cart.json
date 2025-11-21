@@ -1,0 +1,24 @@
+{
+    "groupId": "G20250225001",
+    "items": [
+        {
+            "cartItemId": 1,
+            "productId": 1,
+            "name": "石鍋蓋飯",
+            "price": 150,
+            "quantity": 1,
+            "note": "不要辣",
+            "image": "/images/01.webp"
+        },
+        {
+            "cartItemId": 2,
+            "productId": 10,
+            "name": "咖啡",
+            "price": 70,
+            "quantity": 2,
+            "note": "去冰",
+            "image": "/images/10.webp"
+        }
+    ],
+    "totalAmount": 290
+}

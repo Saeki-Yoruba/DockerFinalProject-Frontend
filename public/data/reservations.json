@@ -1,0 +1,35 @@
+[
+    {
+        "id": 5001,
+        "customerName": "王小姐",
+        "customerPhone": "0912-111-222",
+        "people": 3,
+        "tableCode": "T2",
+        "status": "RESERVED",
+        "startAt": "2025-08-24T18:00:00+08:00",
+        "endAt": "2025-08-24T19:30:00+08:00",
+        "note": "靠窗位"
+    },
+    {
+        "id": 5002,
+        "customerName": "李先生",
+        "customerPhone": "0987-333-444",
+        "people": 2,
+        "tableCode": "",
+        "status": "RESERVED",
+        "startAt": "2025-08-24T19:00:00+08:00",
+        "endAt": "2025-08-24T20:00:00+08:00",
+        "note": ""
+    },
+    {
+        "id": 5003,
+        "customerName": "陳小姐",
+        "customerPhone": "0910-555-666",
+        "people": 4,
+        "tableCode": "T1",
+        "status": "CHECKED_IN",
+        "startAt": "2025-08-24T17:30:00+08:00",
+        "endAt": "2025-08-24T19:00:00+08:00",
+        "note": "壽星"
+    }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "石鍋蓋飯",
+    "price": 150,
+    "description": "韓式熱騰騰石鍋，上桌時滋滋作響，拌勻後香氣四溢。",
+    "image": "/images/01.webp"
+  },
+  {
+    "id": 2,
+    "name": "燒肉丼",
+    "price": 120,
+    "description": "炭火直烤豬肉片，搭配香Q米飯，經典日式風味。",
+    "image": "/images/02.webp"
+  },
+  {
+    "id": 3,
+    "name": "義大利麵",
+    "price": 170,
+    "description": "濃郁番茄紅醬拌義大利麵，酸甜交織的義式經典。",
+    "image": "/images/03.webp"
+  },
+  {
+    "id": 4,
+    "name": "漢堡",
+    "price": 170,
+    "description": "手打牛肉排多汁厚實，搭配新鮮生菜與起司，滿足味蕾。",
+    "image": "/images/04.webp"
+  },
+  {
+    "id": 5,
+    "name": "披薩",
+    "price": 170,
+    "description": "薄脆餅皮鋪上濃厚起司與豐富餡料，焗烤至金黃誘人。",
+    "image": "/images/05.webp"
+  },
+  {
+    "id": 6,
+    "name": "壽司",
+    "price": 230,
+    "description": "新鮮漁獲與醋飯組合，入口即化的日式經典料理。",
+    "image": "/images/06.webp"
+  },
+  {
+    "id": 7,
+    "name": "綜合烤串(5串)",
+    "price": 200,
+    "description": "雞肉、牛肉、蔬菜多樣串燒，炭香四溢，一次滿足。",
+    "image": "/images/07.webp"
+  },
+  {
+    "id": 8,
+    "name": "鬆餅",
+    "price": 130,
+    "description": "外酥內軟的厚鬆餅，淋上蜂蜜與鮮奶油，甜而不膩。",
+    "image": "/images/08.webp"
+  },
+  {
+    "id": 9,
+    "name": "冰淇淋",
+    "price": 120,
+    "description": "綿密香濃的冰淇淋，清涼解暑，多種口味每日供應。",
+    "image": "/images/09.webp"
+  },
+  {
+    "id": 10,
+    "name": "咖啡",
+    "price": 70,
+    "description": "精選阿拉比卡咖啡豆，手工現煮，香醇回甘。",
+    "image": "/images/10.webp"
+  }
+]

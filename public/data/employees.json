@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "fullName": "王小明",
+        "email": "ming@example.com",
+        "phone": "0912111222",
+        "role": "MANAGER",
+        "active": true,
+        "hireDate": "2024-03-01",
+        "avatar": "/images/avatar-01.png",
+        "note": "店長"
+    },
+    {
+        "id": 2,
+        "fullName": "陳小美",
+        "email": "mei@example.com",
+        "phone": "0987333444",
+        "role": "CASHIER",
+        "active": true,
+        "hireDate": "2024-06-15",
+        "avatar": "/images/avatar-02.png",
+        "note": "收銀"
+    },
+    {
+        "id": 3,
+        "fullName": "李阿宏",
+        "email": "ahong@example.com",
+        "phone": "0910555666",
+        "role": "SERVER",
+        "active": false,
+        "hireDate": "2025-01-10",
+        "avatar": "/images/avatar-03.png",
+        "note": "外場兼職"
+    }
+]

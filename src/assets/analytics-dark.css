@@ -1,0 +1,163 @@
+/* ========== 報表專用深色主題 ========== */
+.analytics-dark {
+    color: #f1f5f9;
+}
+
+/* Tabs */
+.analytics-dark .nav-tabs {
+    border-bottom: 1px solid #334155;
+}
+
+.analytics-dark .nav-tabs .nav-link {
+    color: #9ca3af;
+    background-color: transparent;
+    border: none;
+}
+
+.analytics-dark .nav-tabs .nav-link.active {
+    color: #f9fafb;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-bottom: none;
+}
+
+.analytics-dark .dark-tab-content {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-top: none;
+    border-radius: 0 0 0.5rem 0.5rem;
+    color: #f3f4f6;
+}
+
+/* 卡片 */
+.analytics-dark .card,
+.analytics-dark .dark-card {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.analytics-dark .dark-card .card-header {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border-bottom: 1px solid #808996;
+}
+
+/* DataTable */
+.analytics-dark .table-dark {
+    --bs-table-bg: #1e293b;
+    --bs-table-striped-bg: #27364a;
+    --bs-table-hover-bg: #334155;
+    --bs-table-border-color: #475569;
+    --bs-table-color: #f1f5f9;
+}
+
+.analytics-dark .table-dark thead th {
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+    font-weight: 600;
+    border-bottom: 2px solid #475569;
+}
+
+.analytics-dark .table-dark tbody tr:nth-of-type(odd)>* {
+    background-color: #1e293b !important;
+}
+
+.analytics-dark .table-dark tbody tr:nth-of-type(even)>* {
+    background-color: #27364a !important;
+}
+
+.analytics-dark .table-dark tbody tr:hover>* {
+    background-color: #334155 !important;
+}
+
+/* 輸入框 (input/select/textarea) */
+.analytics-dark input,
+.analytics-dark select,
+.analytics-dark textarea,
+.analytics-dark .form-control.dark-input {
+    background-color: #0f172a !important;
+    color: #f9fafb !important;
+    border: 1px solid #475569;
+}
+
+.analytics-dark input:focus,
+.analytics-dark select:focus,
+.analytics-dark textarea:focus,
+.analytics-dark .form-control.dark-input:focus {
+    background-color: #1e293b !important;
+    color: #fff !important;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+}
+
+.analytics-dark input::placeholder {
+    color: #94a3b8;
+}
+
+/* DatePicker 深色化 */
+.analytics-dark .dark-input {
+    --dp-background-color: #0f172a;
+    --dp-text-color: #f9fafb;
+    --dp-border-color: #475569;
+    --dp-hover-color: #1e293b;
+    --dp-primary-color: #3b82f6;
+    --dp-success-color: #10b981;
+    border-radius: 6px;
+    padding: 6px 8px;
+}
+
+.analytics-dark .dp__menu,
+.analytics-dark .dp__calendar,
+.analytics-dark .dp__month_year_wrap {
+    background-color: #1e293b !important;
+    color: #f9fafb !important;
+}
+
+.analytics-dark .dp__cell_inner {
+    color: #e2e8f0 !important;
+}
+
+.analytics-dark .dp__cell_inner:hover {
+    background-color: #334155 !important;
+}
+
+.analytics-dark .dp__active_date {
+    background-color: #3b82f6 !important;
+    color: #fff !important;
+}
+
+/* KPI 卡片 */
+.analytics-dark .kpi-card {
+    background-color: #2d3748;
+    border-left: 5px solid var(--bs-primary);
+    border-radius: 12px;
+}
+
+.analytics-dark .kpi-title {
+    color: #cbd5e1;
+}
+
+.analytics-dark .kpi-value {
+    color: #ffffff;
+}
+
+.analytics-dark .kpi-suffix {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* 圖表容器 */
+.analytics-dark .chart-container {
+    height: 300px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.analytics-dark .chart-body {
+    background-color: #1c222c;
+    border-radius: 0 0 7px 7px;
+}
